@@ -4,7 +4,7 @@ server:
       containers:
         main:
           image:
-            tag: v2.4.1
+            tag: v3.4.0
             pullPolicy: IfNotPresent
           # Elevated hardware security permission
           securityContext:
